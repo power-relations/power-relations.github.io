@@ -1,8 +1,8 @@
 {
   "id": 0,
-  "title": "power outages 2026-12-02T09-16-02Z",
+  "title": "power outages 2026-12-02T09-59-02Z",
   "author": "geojson parser",
-  "duration": 30,
+  "duration": 32,
   "lines": [
     {
       "seq": 0,
@@ -27,7 +27,7 @@
     },
     {
       "seq": 0,
-      "data": "08:53:58",
+      "data": "09:40:48",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -48,10 +48,24 @@
     },
     {
       "seq": 0,
-      "data": "ALAMEDA ",
+      "data": "SANTA CR",
       "fade": 255,
       "transition": 1,
-      "duration": 1200
+      "duration": 700
+    },
+    {
+      "seq": 1,
+      "data": "ANTA CRU",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 2,
+      "data": "NTA CRUZ",
+      "fade": 255,
+      "transition": 1,
+      "duration": 700
     },
     {
       "seq": 0,
@@ -107,7 +121,7 @@
       "data": "        ",
       "fade": 255,
       "transition": 1,
-      "duration": 414800
+      "duration": 214250
     },
     {
       "seq": 0,
@@ -132,7 +146,7 @@
     },
     {
       "seq": 0,
-      "data": "09:01:04",
+      "data": "09:44:34",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -153,14 +167,14 @@
     },
     {
       "seq": 0,
-      "data": "ALAMEDA ",
+      "data": "SOLANO  ",
       "fade": 255,
       "transition": 1,
       "duration": 1200
     },
     {
       "seq": 0,
-      "data": "OUT: 1  ",
+      "data": "OUT: 74 ",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -215,5 +229,5 @@
       "duration": 100
     }
   ],
-  "created_at": "2026-12-02T09-16-02Z"
+  "created_at": "2026-12-02T09-59-02Z"
 }
