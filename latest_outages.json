@@ -1,8 +1,8 @@
 {
   "id": 0,
-  "title": "power outages 2026-12-09T10-44-01Z",
+  "title": "power outages 2026-12-09T11-32-01Z",
   "author": "geojson parser",
-  "duration": 31,
+  "duration": 33,
   "lines": [
     {
       "seq": 0,
@@ -27,7 +27,7 @@
     },
     {
       "seq": 0,
-      "data": "10:20:00",
+      "data": "11:20:28",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -48,21 +48,14 @@
     },
     {
       "seq": 0,
-      "data": "MENDOCIN",
+      "data": "HUMBOLDT",
       "fade": 255,
       "transition": 1,
-      "duration": 700
-    },
-    {
-      "seq": 1,
-      "data": "ENDOCINO",
-      "fade": 255,
-      "transition": 1,
-      "duration": 700
+      "duration": 1200
     },
     {
       "seq": 0,
-      "data": "OUT:1159",
+      "data": "OUT: 1  ",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -114,7 +107,7 @@
       "data": "        ",
       "fade": 255,
       "transition": 1,
-      "duration": 439600
+      "duration": 17800
     },
     {
       "seq": 0,
@@ -139,7 +132,7 @@
     },
     {
       "seq": 0,
-      "data": "10:27:31",
+      "data": "11:20:57",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -160,14 +153,35 @@
     },
     {
       "seq": 0,
-      "data": "MARIN   ",
+      "data": "SANTA CL",
       "fade": 255,
       "transition": 1,
-      "duration": 1200
+      "duration": 700
+    },
+    {
+      "seq": 1,
+      "data": "ANTA CLA",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 2,
+      "data": "NTA CLAR",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 3,
+      "data": "TA CLARA",
+      "fade": 255,
+      "transition": 1,
+      "duration": 700
     },
     {
       "seq": 0,
-      "data": "OUT: 13 ",
+      "data": "OUT: 1  ",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -222,5 +236,5 @@
       "duration": 100
     }
   ],
-  "created_at": "2026-12-09T10-44-01Z"
+  "created_at": "2026-12-09T11-32-01Z"
 }
