@@ -1,8 +1,8 @@
 {
   "id": 0,
-  "title": "power outages 2026-12-21T07-44-02Z",
+  "title": "power outages 2026-12-21T08-00-02Z",
   "author": "geojson parser",
-  "duration": 22,
+  "duration": 26,
   "lines": [
     {
       "seq": 0,
@@ -13,7 +13,7 @@
     },
     {
       "seq": 0,
-      "data": "26-12-21",
+      "data": "26-12-20",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -27,7 +27,7 @@
     },
     {
       "seq": 0,
-      "data": "07:22:00",
+      "data": "21:17:21",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -55,7 +55,7 @@
     },
     {
       "seq": 0,
-      "data": "OUT: 33 ",
+      "data": "OUT: 6  ",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -69,17 +69,45 @@
     },
     {
       "seq": 0,
-      "data": "STORM   ",
+      "data": "TREE CON",
       "fade": 255,
       "transition": 1,
-      "duration": 1200
+      "duration": 700
+    },
+    {
+      "seq": 1,
+      "data": "REE CONT",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 2,
+      "data": "EE CONTA",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 3,
+      "data": "E CONTAC",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 4,
+      "data": " CONTACT",
+      "fade": 255,
+      "transition": 1,
+      "duration": 700
     },
     {
       "seq": 0,
       "data": "        ",
       "fade": 255,
       "transition": 1,
-      "duration": 73400
+      "duration": 600000
     },
     {
       "seq": 0,
@@ -104,7 +132,7 @@
     },
     {
       "seq": 0,
-      "data": "07:23:23",
+      "data": "07:39:36",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -125,7 +153,7 @@
     },
     {
       "seq": 0,
-      "data": "HUMBOLDT",
+      "data": "BUTTE   ",
       "fade": 255,
       "transition": 1,
       "duration": 1200
@@ -159,5 +187,5 @@
       "duration": 100
     }
   ],
-  "created_at": "2026-12-21T07-44-02Z"
+  "created_at": "2026-12-21T08-00-02Z"
 }
