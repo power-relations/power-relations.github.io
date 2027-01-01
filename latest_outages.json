@@ -1,8 +1,8 @@
 {
   "id": 0,
-  "title": "power outages 2027-01-01T21-34-02Z",
+  "title": "power outages 2027-01-01T21-35-02Z",
   "author": "geojson parser",
-  "duration": 376,
+  "duration": 399,
   "lines": [
     {
       "seq": 0,
@@ -1154,77 +1154,105 @@
     },
     {
       "seq": 0,
-      "data": "BRKN POL",
+      "data": "AWAITING",
       "fade": 255,
       "transition": 1,
       "duration": 700
     },
     {
       "seq": 1,
-      "data": "RKN POLE",
+      "data": "WAITING ",
       "fade": 255,
       "transition": 1,
       "duration": 350
     },
     {
       "seq": 2,
-      "data": "KN POLE ",
+      "data": "AITING I",
       "fade": 255,
       "transition": 1,
       "duration": 350
     },
     {
       "seq": 3,
-      "data": "N POLE E",
+      "data": "ITING IN",
       "fade": 255,
       "transition": 1,
       "duration": 350
     },
     {
       "seq": 4,
-      "data": " POLE EQ",
+      "data": "TING INV",
       "fade": 255,
       "transition": 1,
       "duration": 350
     },
     {
       "seq": 5,
-      "data": "POLE EQU",
+      "data": "ING INVE",
       "fade": 255,
       "transition": 1,
       "duration": 350
     },
     {
       "seq": 6,
-      "data": "OLE EQUI",
+      "data": "NG INVES",
       "fade": 255,
       "transition": 1,
       "duration": 350
     },
     {
       "seq": 7,
-      "data": "LE EQUIP",
+      "data": "G INVEST",
       "fade": 255,
       "transition": 1,
       "duration": 350
     },
     {
       "seq": 8,
-      "data": "E EQUIPM",
+      "data": " INVESTI",
       "fade": 255,
       "transition": 1,
       "duration": 350
     },
     {
       "seq": 9,
-      "data": " EQUIPMN",
+      "data": "INVESTIG",
       "fade": 255,
       "transition": 1,
       "duration": 350
     },
     {
       "seq": 10,
-      "data": "EQUIPMNT",
+      "data": "NVESTIGA",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 11,
+      "data": "VESTIGAT",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 12,
+      "data": "ESTIGATI",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 13,
+      "data": "STIGATIO",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 14,
+      "data": "TIGATION",
       "fade": 255,
       "transition": 1,
       "duration": 700
@@ -1410,6 +1438,139 @@
       "fade": 255,
       "transition": 1,
       "duration": 1200
+    },
+    {
+      "seq": 0,
+      "data": "DATE    ",
+      "fade": 255,
+      "transition": 1,
+      "duration": 1200
+    },
+    {
+      "seq": 0,
+      "data": "26-12-30",
+      "fade": 255,
+      "transition": 1,
+      "duration": 1200
+    },
+    {
+      "seq": 0,
+      "data": "TIME UTC",
+      "fade": 255,
+      "transition": 1,
+      "duration": 1200
+    },
+    {
+      "seq": 0,
+      "data": "04:09:11",
+      "fade": 255,
+      "transition": 1,
+      "duration": 1200
+    },
+    {
+      "seq": 0,
+      "data": "UTIL PGE",
+      "fade": 255,
+      "transition": 1,
+      "duration": 1200
+    },
+    {
+      "seq": 0,
+      "data": "COUNTY  ",
+      "fade": 255,
+      "transition": 1,
+      "duration": 1200
+    },
+    {
+      "seq": 0,
+      "data": "SANTA CR",
+      "fade": 255,
+      "transition": 1,
+      "duration": 700
+    },
+    {
+      "seq": 1,
+      "data": "ANTA CRU",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 2,
+      "data": "NTA CRUZ",
+      "fade": 255,
+      "transition": 1,
+      "duration": 700
+    },
+    {
+      "seq": 0,
+      "data": "OUT: 6  ",
+      "fade": 255,
+      "transition": 1,
+      "duration": 1200
+    },
+    {
+      "seq": 0,
+      "data": "CAUSE   ",
+      "fade": 255,
+      "transition": 1,
+      "duration": 1200
+    },
+    {
+      "seq": 0,
+      "data": "REPAIR W",
+      "fade": 255,
+      "transition": 1,
+      "duration": 700
+    },
+    {
+      "seq": 1,
+      "data": "EPAIR WI",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 2,
+      "data": "PAIR WIR",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 3,
+      "data": "AIR WIRE",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 4,
+      "data": "IR WIRE ",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 5,
+      "data": "R WIRE D",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 6,
+      "data": " WIRE DW",
+      "fade": 255,
+      "transition": 1,
+      "duration": 350
+    },
+    {
+      "seq": 7,
+      "data": "WIRE DWN",
+      "fade": 255,
+      "transition": 1,
+      "duration": 700
     },
     {
       "seq": 0,
@@ -2637,5 +2798,5 @@
       "duration": 100
     }
   ],
-  "created_at": "2027-01-01T21-34-02Z"
+  "created_at": "2027-01-01T21-35-02Z"
 }
